@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="lt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kompetencijos</title>
+    <style>
+        .kanban {
+            display: flex;
+            gap: 20px;
+        }
+        .kanban > div {
+            flex: 1;
+            padding: 20px;
+            border: 1px solid #ccc;
+        }
+        table {
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #eee;
+        }
+        .progress {
+            margin-top: 20px;
+        }
+        .progress-bar {
+            width: 100%;
+            background-color: #ddd;
+            height: 20px;
+        }
+        .progress-fill {
+            width: 100%;
+            height: 20%;
+            background-color: #00a8e8;
+        }
+        .statistics {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+        }
+        .statistics p {
+            margin: 5px;
+            display: inline-block;
+            margin-right: 30px;
+        }
+    </style>
+    </head>
+    <body>
+        <h1>Kompetencijų pažanga</h1>
+        <div class="kanban">
+        <div>
+        <h2>Planuojama</h2>
+        <div>
+            <h3>JavaScript įvykiai</h3>
+            <p>Būsena: Planuojama</p>
+            <p>XP: 40</p>
+        </div>
+        <div>
+            <h3>DOM valdymas</h3>
+            <p>Būsena: Planuojama</p>
+            <p>XP: 40</p>
+        </div>
+        </div>
+        <div>
+            <h2>Mokomasi</h2>
+            <div>
+                <h3>HTML pagrindai</h3>
+                <p>Būsena: Mokomasi</p>
+                <p>XP: 30</p>
+            </div>
+            <div>
+                <h3>CSS stilizavimas</h3>
+                <p>Būsena: Mokomasi</p>
+                <p>XP: 70</p>
+            </div>
+            <div>
+                <h3>Formų validacija</h3>
+                <p>Būsena: Mokomasi</p>
+                <p>XP: 20</p>
+            </div>
+        </div>
+        <div>
+            <h2>Atlikta</h2>
+            <div>
+                <h3>Responsive dizainas</h3>
+                <p>Būsena: Atlikta</p>
+                <p>XP: 40</p>
+            </div>
+            <div>
+                <h3>GitHub Pages</h3>
+                <p>Būsena: Atlikta</p>
+                <p>XP: 20</p>
+            </div>
+            <div>
+                <h3>Flexbox/Grid</h3>
+                <p>Būsena: Atlikta</p>
+                <p>XP: 30</p>
+            </div>
+        </div>
+    </div>
+    <div class="statistics">
+        <p>Bendrų įgūdžių: 8</p>
+        <p>Atlikta: 3</p>
+        <p>Procentas: 37.5%</p>
+    </div>
+    <table>
+        <tr>
+            <th>Lygis</th>
+            <th>Patirtis</th>
+            <th>Rangas</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>0-49 XP</td>
+            <td>Pradedantysis</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>50-149 XP</td>
+            <td>Praktikantas</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>150-299 XP</td>
+            <td>Specialistas</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>300+ XP</td>
+            <td>Profesionalas</td>
+        </tr>
+    </table>
+    <div class="progress">
+        <p>Progresas iki lygio 100%</p>
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+</body>
+</html>

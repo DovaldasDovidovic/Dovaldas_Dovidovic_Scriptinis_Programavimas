@@ -1,0 +1,269 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+/*svetaines sriftai*/
+h1 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #00a8e8;
+}
+
+h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #00a8e8;
+}
+
+h3 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+h4 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #00a8e8;
+}
+
+h5 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+h6 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #00a8e8;
+}
+
+p {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #c9d6dc;
+}
+/*mygtukai*/
+button,
+.btn {
+  background-color: #00a8e8;
+  color: #ffffff;
+  border: 2px solid #00a8e8;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover,
+.btn:hover {
+  background-color: transparent;
+  color: #00a8e8;
+  border-color: #00a8e8;
+}
+
+button:active,
+.btn:active {
+  background-color: #0077a8;
+  color: #ffffff;
+  transform: scale(0.97);
+}
+/*nuorados*/
+a {
+  color: #00a8e8;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+a:active {
+  color: #0077a8;
+}
+/*tarpai*/
+#about {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+/*blokai*/
+#about .container {
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+#resume {
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+#resume .container {
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+#portfolio {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+#portfolio .container {
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+#about .content {
+  padding: 25px;
+  border: 1px solid rgba(0, 168, 232, 0.25);
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+#resume .resume-item {
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(0, 168, 232, 0.25);
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+#portfolio .portfolio-item {
+  margin-bottom: 30px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+/*atnaujinimas*/
+
+#header {
+  background: rgba(10, 20, 30, 0.95);
+  border-bottom: 2px solid #00a8e8;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+#scroll-top {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #00a8e8;
+  border: 2px solid #ffffff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+/*sarasu stilius*/
+ol {
+  counter-reset: paslauga;
+  list-style: none;
+  padding-left: 0;
+}
+
+/*numeruotas sarasas*/
+ol > li {
+  counter-increment: paslauga;
+  margin-bottom: 12px;
+  padding: 10px 15px;
+  border-left: 3px solid #00a8e8;
+  background: rgba(0, 168, 232, 0.08);
+}
+
+ol > li::before {
+  content: counter(paslauga) ". ";
+  font-weight: 700;
+  color: #00a8e8;
+}
+
+
+/*nenumeruotas sarasas*/
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul > li {
+  margin-bottom: 10px;
+}
+
+#services ul > li::before {
+  content: "▸";
+  color: #00a8e8;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+
+/*idetinis sarasas*/
+ul ul {
+  margin-top: 8px;
+  margin-left: 25px;
+  padding-left: 15px;
+  border-left: 2px solid rgba(0, 168, 232, 0.4);
+}
+
+ul ul li {
+  font-size: 14px;
+  color: #aebbc2;
+}
+
+ul ul li::before {
+  content: "–";
+  color: #ffffff;
+  margin-right: 8px;
+}
+
+
+/*lentele*/
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+}
+
+/*antrastinė eilute*/
+table thead {
+  background: #00a8e8;
+  color: #ffffff;
+}
+
+table th {
+  padding: 15px;
+  text-align: center;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/*lenteles langeliai*/
+table td {
+  padding: 15px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/*zebra stilius*/
+table tbody tr:nth-child(even) {
+  background: rgba(0, 168, 232, 0.08);
+}
+
+table tbody tr:nth-child(odd) {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/*eilutes efektas uzvedus pele*/
+table tbody tr:hover {
+  background-color: rgba(0, 168, 232, 0.18) !important;
+  color: #ffffff !important;
+  transition: 0.2s ease;
+}
+
+table tbody tr:hover td {
+  background-color: rgba(0, 168, 232, 0.18) !important;
+  color: #ffffff !important;
+}
