@@ -267,3 +267,56 @@ table tbody tr:hover td {
   background-color: rgba(0, 168, 232, 0.18) !important;
   color: #ffffff !important;
 }
+.gradient-bg {
+  background: linear-gradient(120deg, #050a0c, #152d37, #003b52);
+  background-size: 200% 200%;
+  animation: gradientAnimation 5s ease infinite;
+}
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }       
+}
+.about-shapes {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+.shape {
+  width: 50px;
+  height: 50px;
+  background: #00a8e8;
+}
+.circle {
+  border-radius: 50%;
+  border: 8px solid #00a8e8;
+  border-top-color: white;
+  animation: rotate 4s linear infinite;
+}
+.triangle {
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  animation: rotate 4s linear infinite;
+}
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
