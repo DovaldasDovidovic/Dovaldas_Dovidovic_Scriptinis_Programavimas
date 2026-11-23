@@ -1,6 +1,9 @@
-console.log("Ar veikia JS??")
 document.addEventListener("DOMContentLoaded", function () {
 const form = document.querySelector(".cv-form");
+const mygtukas = form.querySelector("button[type='submit']");
+form.addEventListener("input", function () {
+    mygtukas.disabled =!form.checkValidity();
+});
 form.addEventListener("submit", function (event) {
     event.preventDefault();
     const vardas = document.querySelector("input[name='vardas']").value;
