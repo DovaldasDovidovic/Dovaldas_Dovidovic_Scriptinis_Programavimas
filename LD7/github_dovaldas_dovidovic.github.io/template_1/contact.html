@@ -124,33 +124,44 @@
               <h3>Get In Touch</h3>
               <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
 
-              <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <form class="cv-form" data-aos="fade-up" data-aos-delay="200">
                 <div class="row gy-4">
 
                   <div class="col-md-6">
-                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                    <input type="text" name="vardas" class="form-control" placeholder="Vardas" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <input type="text" name="pavarde" class="form-control" placeholder="Pavardė" required>
                   </div>
 
                   <div class="col-md-6 ">
-                    <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                    <input type="email" class="form-control" name="email" placeholder="email" required>
                   </div>
 
                   <div class="col-12">
-                    <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                    <input type="tel" name="telefonas" class="form-control" placeholder="Telefono numeris" required>
                   </div>
 
                   <div class="col-12">
-                    <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                    <input type="text" name="adresas" class="form-control" placeholder="Adresas" required>
                   </div>
 
-                  <div class="col-12 text-center">
-                    <div class="loading">Loading</div>
-                    <div class="error-message"></div>
-                    <div class="sent-message">Your message has been sent. Thank you!</div>
-
-                    <button type="submit" class="btn">Send Message</button>
+                  <div class="col-4">
+                        <label class="rating-label">Kaip vertinate svetainę?</label>
+                    <input type="number" name="vertinimas1" class="form-control" min="1" max="10" required>
                   </div>
 
+                  <div class="col-4">
+                    <label class="rating-label">Kaip vertinate dizainą?</label>
+                    <input type="number" name="vertinimas2" class="form-control" min="1" max="10" required>
+                  </div>
+
+                  <div class="col-4">
+                    <label class="rating-label">Kaip vertinate funkcionalumą?</label>
+                    <input type="number" name="vertinimas3" class="form-control" min="1" max="10" required>
+                  </div>
+                    <button type="submit" class="btn">Siųsti</button>
                 </div>
               </form>
 
@@ -205,6 +216,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
 
 </body>
 

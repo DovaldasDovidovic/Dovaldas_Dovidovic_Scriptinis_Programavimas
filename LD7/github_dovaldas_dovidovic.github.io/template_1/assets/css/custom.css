@@ -319,4 +319,26 @@ table tbody tr:hover td {
     transform: translateY(-20px);
   }
 }
+.rating-label {
+    display: block;
+    min-height: 48px;
+}
+.cv-form button[type="submit"] {
+    width: auto;
+    padding: 12px 35px;
+}
+#success-message {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: 500;
+}
+.form-result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+}
 
+.form-result {
+    margin-top: 15px;
+    line-height: 1.5;
+}
