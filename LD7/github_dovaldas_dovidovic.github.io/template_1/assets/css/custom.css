@@ -337,3 +337,6 @@ table tbody tr:hover td {
     padding: 15px;
     border-radius: 8px;
 }
+.btn-clear {
+  width:auto !important;
+}

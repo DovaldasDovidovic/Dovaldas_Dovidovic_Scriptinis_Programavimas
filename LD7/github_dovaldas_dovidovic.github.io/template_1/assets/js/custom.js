@@ -1,6 +1,34 @@
 document.addEventListener("DOMContentLoaded", function () {
 const form = document.querySelector(".cv-form");
 const mygtukas = form.querySelector("button[type='submit']");
+const isvalyti = document.getElementById("isvalyti");
+isvalyti.addEventListener("click", function () {
+    form.reset();
+    mygtukas.disabled = true;
+});
+const laukeliai = form.querySelectorAll("input, textarea");
+const telefonas = form.querySelector("input[name='telefonas']");
+telefonas.addEventListener("input", function () {
+    let skaiciai = telefonas.value.replace(/\D/g,"");
+    if (skaiciai.startsWith("370")) {
+        skaiciai = skaiciai.substring(3);
+    }
+    skaiciai = skaiciai.substring(0, 8);
+    if (skaiciai.length > 3) {
+        telefonas.value = "+370 " + skaiciai.substring(0,3) + " " + skaiciai.substring(3);
+    } else {
+        telefonas.value = "+370 " + skaiciai;
+    }
+});
+laukeliai.forEach(function (laukelis) {
+    laukelis.addEventListener("input", function (){
+        if (!laukelis.checkValidity()) {
+            laukelis.style.border ="1px solid red";
+        } else {
+            laukelis.style.border = "";
+        }
+    });
+});
 form.addEventListener("input", function () {
     mygtukas.disabled =!form.checkValidity();
 });
