@@ -112,54 +112,20 @@
     <body>
         <h1>Kompetencijų pažanga</h1>
         <div class="kanban">
-        <div>
+    <div>
         <h2>Planuojama</h2>
-        <div>
-            <h3>JavaScript įvykiai</h3>
-            <p>Būsena: Planuojama</p>
-            <p>XP: 40</p>
-        </div>
-        <div>
-            <h3>DOM valdymas</h3>
-            <p>Būsena: Planuojama</p>
-            <p>XP: 40</p>
-        </div>
-        </div>
-        <div>
-            <h2>Mokomasi</h2>
-            <div>
-                <h3>HTML pagrindai</h3>
-                <p>Būsena: Mokomasi</p>
-                <p>XP: 30</p>
-            </div>
-            <div>
-                <h3>CSS stilizavimas</h3>
-                <p>Būsena: Mokomasi</p>
-                <p>XP: 70</p>
-            </div>
-            <div>
-                <h3>Formų validacija</h3>
-                <p>Būsena: Mokomasi</p>
-                <p>XP: 20</p>
-            </div>
-        </div>
-        <div>
-            <h2>Atlikta</h2>
-            <div>
-                <h3>Responsive dizainas</h3>
-                <p>Būsena: Atlikta</p>
-                <p>XP: 40</p>
-            </div>
-            <div>
-                <h3>GitHub Pages</h3>
-                <p>Būsena: Atlikta</p>
-                <p>XP: 20</p>
-            </div>
-            <div>
-                <h3>Flexbox/Grid</h3>
-                <p>Būsena: Atlikta</p>
-                <p>XP: 30</p>
-            </div>
+        <div id="planuojama"></div>
+    </div>
+
+    <div>
+        <h2>Mokomasi</h2>
+        <div id="mokomasis"></div>
+    </div>
+
+    <div>
+        <h2>Atlikta</h2>
+        <div id="atlikta"></div>
+    </div>
         </div>
     </div>
     <div class="statistics">
@@ -194,10 +160,13 @@
             <td>Profesionalas</td>
         </tr>
     </table>
+    <div id="lygio-rezultatas"></div>
     <div class="progress">
         <p>Progresas iki lygio 100%</p>
         <div class="progress-bar">
             <div class="progress-fill"></div>
         </div>
+        </div>
+        <script src="assets/js/competencies.js"></script>
 </body>
 </html>
