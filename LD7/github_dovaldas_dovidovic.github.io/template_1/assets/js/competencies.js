@@ -22,7 +22,7 @@ const igudziai = [
     {
         pavadinimas: "Formų validacija",
         busena: "Mokomasi",
-        xp: 20
+        xp: 30
     },
     {
         pavadinimas: "Responsive dizainas",
@@ -40,6 +40,15 @@ const igudziai = [
         xp: 30
     }
 ];
+
+function issaugotiDuomenis() {
+    localStorage.setItem("igudziai", JSON.stringify(igudziai));
+}
+const issaugoti = localStorage.getItem("igudziai");
+if (issaugoti) {
+    const issaugotiIgudziai = JSON.parse(issaugoti);
+    igudziai.splice(0, igudziai.length, ...issaugotiIgudziai);
+}
 
 function rodytiIgudzius() {
     const planuojama = document.getElementById("planuojama");
@@ -78,6 +87,7 @@ function rodytiIgudzius() {
         const pasirinkimas = kortele.querySelector(".busenos-pasirinkimas");
         pasirinkimas.addEventListener("change", function () {
             igudis.busena = pasirinkimas.value;
+            issaugotiDuomenis();
             rodytiIgudzius();
             atnaujintiStatistika();
             atnaujintiLygi();
@@ -156,3 +166,4 @@ console.log("Bendri XP:", bendriXp);
 console.log("Lygis:", lygis);
 console.log("Rangas:", rangas);
 }
+atnaujintiLygi();

@@ -7,7 +7,7 @@
     <style>
         .kanban {
             display: flex;
-            gap: 20px;
+            gap: 12px;
         }
         .kanban > div {
             flex: 1;
@@ -56,9 +56,9 @@
         }
         .kanban {
             display: flex;
-            gap: 20px;
-            max-width: 1200px;
-            margin: 30px auto;
+            gap: 12px;
+            max-width: 1500px;
+            margin: 20px auto;
         }
         .kanban > div {
             flex: 1;
@@ -66,12 +66,6 @@
             border: 1px solid #00a8e8;
             border-radius: 10px;
             background-color: #10252f;
-        }
-        .kanban > div > div {
-            padding: 10px;
-            margin-bottom: 10px;
-            border: 1px solid #234451;
-            border-radius: 5px;
         }
         .statistics {
             max-width: 1200px;
@@ -107,6 +101,96 @@
             height: 20%;
             background-color: #00a8e8;
         }
+        #planuojama,
+        #mokomasis,
+        #atlikta {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px;
+}
+
+        #planuojama > div,
+        #mokomasis > div,
+        #atlikta > div {
+            padding: 7px;
+            border: 1px solid #234451;
+            border-radius: 5px;
+            box-sizing: border-box;
+}
+        #planuojama h3,
+        #mokomasis h3,
+        #atlikta h3 {
+            font-size: 14px;
+            margin: 4px 0 8px;
+}
+
+        #planuojama p,
+        #mokomasis p,
+        #atlikta p {
+            margin: 5px 0;
+            font-size: 13px;
+}
+
+        #planuojama label,
+        #mokomasis label,
+        #atlikta label {
+            font-size: 12px;
+}
+        .kanban > div {
+            height: 500px;
+            box-sizing: border-box;
+            padding: 10px 20px 20px 20px;
+}
+
+        #planuojama,
+        #mokomasis,
+        #atlikta {
+            height: calc(100% - 50px);
+            overflow-y: auto;
+            overflow-x: hidden;
+            box-sizing: border-box;
+}
+        #planuojama > div,
+        #mokomasis > div,
+        #atlikta > div {
+            height: 120px;
+            box-sizing: border-box;
+}
+        #planuojama,
+        #mokomasis,
+        #atlikta {
+            grid-auto-rows: 120px;
+            align-content: start;
+}
+        #planuojama,
+        #mokomasis,
+        #atlikta {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px;
+            grid-auto-rows: 120px;
+            align-content: start;
+            overflow-y: auto;
+            overflow-x: hidden;
+}
+
+        #planuojama > div,
+        mokomasis > div,
+        #atlikta > div {
+            height: 120px;
+            min-height: 120px;
+            max-height: 120px;
+            box-sizing: border-box;
+            overflow: hidden;
+}
+        h1 {
+            text-align: center;
+}
+
+        .kanban > div > h2 {
+            text-align: center;
+}
+        
     </style>
     </head>
     <body>
